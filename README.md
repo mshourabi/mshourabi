@@ -1,27 +1,25 @@
-
+```json
 {
-  "firstName": "Majid",
-  "lastName": "Shourabi",
-  "interests": [
-    ![Java](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)
-    ![Go](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg)
-    ![Web](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)
-    ![DevOps](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg)
-  ]
+  "profile": {
+    "firstName": "Majid",
+    "lastName": "Shourabi",
+    "yearOfBirth": 1988,
+    "interests": [
+      "Java",
+      "Go",
+      "Web Development",
+      "DevOps"
+    ]
+  }
 }
+```
 
-
-<!--
-**mshourabi/mshourabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://cdn.simpleicons.org/java" width="36" alt="Java" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/go" width="36" alt="Go" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5" width="36" alt="Web Development" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker" width="36" alt="DevOps" />
+</p>
