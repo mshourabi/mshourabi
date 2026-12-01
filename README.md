@@ -1,17 +1,14 @@
 
-```json
 {
-  "profile": {
-    "firstName": "Majid",
-    "lastName": "Shourabi",
-    "interests": [
-      "Java",
-      "Go",
-      "Web Development"
-    ]
-  }
+  "firstName": "Majid",
+  "lastName": "Shourabi",
+  "interests": [
+    ![Java](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)
+    ![Go](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg)
+    ![Web](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)
+    ![DevOps](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg)
+  ]
 }
-```
 
 
 <!--
